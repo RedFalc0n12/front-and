@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+    <!--<link rel="stylesheet" href="login.css">-->
+</head>
+
+<body>
+    <div class="cabeça">
+        <div class="top">
+            <h1>task.manager</h1>
+        </div>
+    </div>
+    <div class="login">
+        <fieldset>
+            <h2>login</h2>
+            <form action="/login" method="post">
+                <input type="text" id="usuario" name="usuario" aria-label="Nome" placeholder="Nome de usuario"
+                    class="inplogin" required><br>
+                <p></p>
+                <input type="password" id="senha" name="senha" aria-label="Senha" placeholder="Senha" class="inplogin"
+                    required><br>
+                <p></p>
+                <input type="submit" id="botao" value="Entrar" class="botao" enterkeyhint="enter"><br>
+        </fieldset>
+        </form>
+    </div>
+
+
+
+
+
+    <!--####  script  ####-->
+    <script>
+        erro = "{{erro}}"
+        if (erro !== "") {
+            alert(erro)
+        }
+
+    </script>
+</body>
+
+</html>

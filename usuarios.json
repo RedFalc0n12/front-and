@@ -1,0 +1,69 @@
+{
+  "usuarios": [
+    {
+      "_id": "f8cccd6a69ad4d2501e6e512390c29dfb0e918c8bd19928f36f33f611ff95df6",
+      "usuario": "jose",
+      "email": "jose@gmail.com",
+      "senha": "1cd763f4482ed8c2f58fe7608542b975c0b158c81aae7aaade5d58b0164b4a37",
+      "nascimento": "2025-11-02",
+      "tarefas": [
+        {
+          "0": "muito\r\nbom esse shampu\r\nque compri para \r\nminha mulher\r\nyasmin é linda e maravilhora"
+        }
+      ]
+    },
+    {
+      "_id": "83fa175086761e0ac4f26e54420b87fa127d94b4c7e8defa36a0e1dc6791c0ad",
+      "usuario": "felipe",
+      "email": "felipe@gmail.com",
+      "senha": "1d1489430099cc311fb95a592f377622a1bbb81aa1a068b7d7f3901ca1985631",
+      "nascimento": "2004-04-02",
+      "tarefas": [
+        {
+          "0": "fezz"
+        },
+        {
+          "3": "criar função para deletar tarefa"
+        },
+        {
+          "4": "estudar o CRUD"
+        },
+        {
+          "5": "estudar apenas um assunto "
+        }
+      ]
+    },
+    {
+      "_id": "300150415d962dc7f926f3d1f7ac9e32e8a77a52cb30d975a12f6d3012670917",
+      "usuario": "jota",
+      "email": "jota@gmail.com",
+      "senha": "c56a98de3e569b724349be4b6edeef773543cf0ac1a386c374c4634f310bd99e",
+      "nascimento": "2003-08-02",
+      "tarefas": [
+        {
+          "0": "fezz"
+        }
+      ]
+    },
+    {
+      "_id": "5f135b4057a14e8a1270a5c4c71c9132597094ddf521e0cc11477919d4b3a0db",
+      "usuario": "yas",
+      "email": "yasmin@gmail.com",
+      "senha": "0d3e300e11c53be7c316b2178ad209199fdaaac7663624b846fb3b7769d64e27",
+      "nascimento": "2003-01-12",
+      "tarefas": []
+    },
+    {
+      "_id": "6c3426c1df3a0804adfb9d15a53b1e9b7ff390fa7a422da75ea7785f57408f8c",
+      "usuario": "aluno",
+      "email": "aluno@gmail.com",
+      "senha": "a21d6f3803f0491c32444ef91a0836be243cc4da5186357e805b7009a5b0669b",
+      "nascimento": "2005-05-05",
+      "tarefas": [
+        {
+          "0": "felipe"
+        }
+      ]
+    }
+  ]
+}

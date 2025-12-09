@@ -1,0 +1,120 @@
+/* HH*/
+/* Divs*/
+h1 {
+    height: inherit;
+    width: inherit;
+    font-size: xx-large;
+    position: absolute;
+
+    text-align: center;
+
+}
+
+div.cabeça {
+    background-color: rgba(90, 50, 16, 0.8);
+    border: hidden;
+    margin-left: -1%;
+    margin-right: -0.5%;
+    position: block;
+
+}
+
+div.top {
+    height: 100px;
+    width: 50%;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -1%;
+
+
+
+}
+
+div.cadastro {
+    height: 60%;
+    width: 50%;
+    margin: 0%;
+    position: absolute;
+    right: 50%;
+    bottom: 50%;
+    transform: translate(50%, 50%);
+    border: solid;
+    border-radius: 60px;
+    border-color: rgb(128, 128, 128, 0.4);
+
+}
+
+fieldset {
+    border-color: rgb(128, 128, 128, 0);
+    border-radius: 0px;
+
+}
+
+h2 {
+    font-size: xx-large;
+    text-align: center;
+}
+
+form {
+    font-size: large;
+    text-align: left;
+
+}
+
+input.cadastrar {
+    width: 20%;
+    height: 10%;
+    position: absolute;
+    right: 50%;
+    transform: translate(50%, 50%);
+    font-size: larger;
+}
+
+input.login {
+    width: 20%;
+    height: 10%;
+    position: absolute;
+    right: 50%;
+    transform: translate(50%, 50%);
+    font-size: larger;
+}
+
+/* cor padrão do link */
+a {
+    margin-top: 2%;
+    position: absolute;
+    right: 50%;
+    transform: translate(50%, 50%);
+}
+
+/* quando o mouse passa por cima */
+a:hover {
+    color: red;
+}
+
+/* quando o link já foi visitado */
+a:visited {
+    text-align: center;
+}
+
+/* quando o link está ativo (clicando) */
+a:active {
+    color: black;
+}
+
+input.inpcadastro {
+    margin-top: 0%;
+    width: 50%;
+    height: 20px;
+    text-shadow: 50%;
+    position: absolute;
+    right: 50%;
+    transform: translate(50%, 50%);
+    font-size: larger;
+}
+
+
+body {
+    background-color: lightblue;
+}

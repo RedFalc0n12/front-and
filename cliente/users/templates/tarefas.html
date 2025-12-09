@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tarefas </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tarefas.css') }}">
+
+
+</head>
+
+<body>
+    <div class="cabeça">
+        <div class="top">
+            <h1>task.manager</h1>
+        </div>
+    </div>
+    <div class="tarefas">
+        <form action="/tarefas" method="post">
+            <fieldset style="border: hidden;">
+                <h2>tarefas do {{usuario}} </h2>
+                <div class="conteiner">
+                    <textarea  id="tarefa" name="criar" placeholder="Digite sua tarefa"></textarea>
+                    <button type="submit" class="botao" onclick="">Adicionar</button>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+    <table>
+        <tr>
+
+            <th class="tarefa">tarefa</th>
+            <th class="deletar">deletar</th>
+
+        </tr>
+
+        {% for l in tarefas %}
+
+        {% for i,t in l.items() %}
+        <form id="form_tarefas" action="/tarefas" method="post">
+            <tr>
+                <td> <textarea class="txt" id="tarefa_{{i}}" name="{{i}}" disabled>{{t}}</textarea></td>
+                <td><input class="deletar" id="deletar" type="button" name="botao" value="DELETAR"
+                        onclick="delet('tarefa_{{i}}')"></input></td>
+            </tr>
+            {% endfor %}
+            {% endfor %}
+            <input id="salvar" type="submit" name="salvar" disabled value="SALVAR"></input>
+        </form>
+        <input id="editar" type="button" name="botao" value="EDIT" onclick="alavanca()"></input>
+    </table>
+
+
+
+
+
+    <!--####  script  ####-->
+    <script src="{{ url_for('static', filename='/js/tarefas.js') }}"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <!--css pelo python-->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cadastro.css') }}">
+    <!--<link rel="stylesheet" href="cadastro.css">-->
+
+</head>
+
+<body>
+    <div class="cabeça">
+        <div class="top">
+            <h1>task.manager</h1>
+        </div>
+    </div>
+    <div class="cadastro">
+        <fieldset>
+            <h2>cadastro</h2>
+            <form action="/cadastro" method="post">
+                <input type="text" id="unome" name="usuario" aria-label="Nome" placeholder="Nome de usuario"
+                    class="inpcadastro"><br>
+                <p></p>
+                <input type="email" name="email" id="email" aria-label="Email" placeholder="Email"
+                    class="inpcadastro"><br>
+                <p></p>
+                <input type="password" name="senha" id="senha" aria-label="Senha" placeholder="Senha"
+                    class="inpcadastro"><br>
+                <p></p>
+                <input type="date" name="nascimento" id="nascimento" aria-label="Maior de 18" placeholder="Maior de 18"
+                    class="inpcadastro"><br>
+                <p></p>
+                <input type="submit" id="criar_user" name="botao" value="Cadastrar" class="cadastrar"><br>
+                <p></p>
+                <a href="http://127.0.0.1:5001/login" class="login">Já possui cadastro</a><br>
+
+        </fieldset>
+        </form>
+    </div>
+
+
+
+
+
+    <!--####  script  ####-->
+    <script src="{{ url_for('static', filename='/js/tarefas.js') }}">
+        
+
+
+    </script>
+</body>
+
+</html>
